@@ -15,9 +15,7 @@ This file guides design decisions, not component implementation. It intentionall
 # Authority and scope
 
 - Use the current app theme and shared component library as the implementation source of truth for component APIs, variants, states and styling.
-- Use approved Figma specifications as the visual design reference and `design-tokens.tokens.json` as the authoritative source for exported token values. Do not assume the export contains every runtime token or component specification.
 - Use this document for component selection, composition, hierarchy, accessibility and interaction intent. Discover actual source paths and supported APIs in the repository; do not invent them.
-- If Figma, exported tokens and runtime implementation disagree, report the discrepancy. For a page-level task, retain existing component implementation unless a system-level change is explicitly authorised.
 - Follow explicit task scope and repository engineering instructions. Do not interpret this document as permission to refactor the design system.
 
 # Agent workflow
@@ -31,7 +29,7 @@ This file guides design decisions, not component implementation. It intentionall
 
 # Colors
 
-Use the theme's semantic roles for surfaces, text, borders, actions, selection, focus and feedback. Use the existing primary button variant for the main action; do not assume the brand accent is the button fill. Keep supporting text quieter than primary text, but never use low-contrast metadata styling for essential information. Reserve client branding for approved client contexts.
+Use the theme's semantic roles for surfaces, text, borders, actions, selection, focus and feedback. Use the existing primary button style for the main action: a contained button with no color set. The primary style is not the brand accent color. Keep supporting text quieter than primary text, but never use low-contrast metadata styling for essential information. Reserve client branding for approved client contexts.
 
 Use the existing chart palette and chart components. Distinguish categorical series with labels, legends or patterns; use an approved sequential ramp for ordered data. Never rely on color alone for status, errors, selection or data categories.
 
@@ -104,27 +102,27 @@ AI-generated interfaces must avoid unnecessary decoration and generic AI design 
 
 # Hard UI rules
 
-Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining.
-No Rounded card with a colored left-border accent
-No emoji as icons or bullets in the UI
-No gradient
-No pill badges or eyebrow tags above headlines.
-No glassmorphism, blur, or glow.
-No decorative shadows; shadows only on floating layers, using existing component styles.
-No icon in a colored rounded square, and no decorative icons.
-No centered-everything layouts.
-No three-up feature grids.
-No cards inside cards, and no card where spacing would do.
-No hero filler (blobs, 3D shapes, tilted screenshots).
-No fake content (logos, testimonials, stats, lorem ipsum).
-No decorative motion (scroll fade-ins, parallax, shimmer).
-No hover scale or lift.
-No marketing-adjective copy.
-No placeholder-as-label, and no vague errors.
-One primary button per view, with outcome-named labels.
-No generic framework palette or typeface; use the existing ONEdesign theme and typography, with one accent color for one purpose.
-Reuse existing components wherever possible. Do not create new components unless no existing component can meet the need.
-Place secondary explanations, complementary details, definitions, and contextual guidance behind an information (ⓘ) icon or another appropriate disclosure control.
+- Avoid unnecessary secondary labels and descriptions. Let the layout do the explaining.
+- No Rounded card with a colored left-border accent
+- No emoji as icons or bullets in the UI
+- No gradient
+- No pill badges or eyebrow tags above headlines.
+- No glassmorphism, blur, or glow.
+- No decorative shadows; shadows only on floating layers, using existing component styles.
+- No icon in a colored rounded square, and no decorative icons.
+- No centered-everything layouts.
+- No three-up feature grids.
+- No cards inside cards, and no card where spacing would do.
+- No hero filler (blobs, 3D shapes, tilted screenshots).
+- No fake content (logos, testimonials, stats, lorem ipsum).
+- No decorative motion (scroll fade-ins, parallax, shimmer).
+- No hover scale or lift.
+- No marketing-adjective copy.
+- No placeholder-as-label, and no vague errors.
+- One primary button per view, with outcome-named labels.
+- No generic framework palette or typeface; use the existing ONEdesign theme and typography, with one accent color for one purpose.
+- Reuse existing components wherever possible. Do not create new components unless no existing component can meet the need.
+- Place secondary explanations, complementary details, definitions, and contextual guidance behind an information (ⓘ) icon or another appropriate disclosure control.
 
 # Review before delivery
 
