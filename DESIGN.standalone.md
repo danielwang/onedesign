@@ -1058,7 +1058,7 @@ Choose components by user intent, not appearance. Prefer the existing component 
 
 Keep the main task prominent. Group related content and actions. Use progressive disclosure for secondary information. Preserve user input and context during recovery. Consider empty, loading, error, success and permission states where relevant. For destructive or consequential actions, provide appropriate confirmation or recovery. Use familiar patterns before introducing novel interactions.
 
-### UI writing
+# UI writing
 
 - Write clear, concise, human and action-oriented UI copy.
 - Use plain English.
