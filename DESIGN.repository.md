@@ -1,9 +1,9 @@
 ---
 name: ONEdesign
-version: "2.0.0 beta"
+version: "2.1.0 beta"
+last-updated: "2026-12-04"
 mode: repository-aware
-last-updated: "2026-11-24"
-description: The repository version teaches AI how to design UI with the existing nebulaONE system.
+description: A lightweight design guide for AI coding agents working within an existing application codebase. It guides component selection, layout and interaction patterns while relying on the existing component library, theme and design tokens as the source of truth. It avoids duplicating specifications or introducing conflicting styles. Usecase for N1 production development, feature implementation and UI improvements within an N1 codebase.
 ---
 
 # Overview
@@ -80,6 +80,24 @@ Choose components by user intent, not appearance. Prefer the existing component 
 | Tooltip or disclosure | Optional explanation; keep essential instructions visible. |
 
 Keep the main task prominent. Group related content and actions. Use progressive disclosure for secondary information. Preserve user input and context during recovery. Consider empty, loading, error, success and permission states where relevant. For destructive or consequential actions, provide appropriate confirmation or recovery. Use familiar patterns before introducing novel interactions.
+
+### UI writing
+
+- Write clear, concise, human and action-oriented UI copy.
+- Use plain English.
+- Use sentence case for button labels.
+- Use title case for headings.
+- Follow established product terminology. Do not invent new names for existing concepts.
+- Use nouns for navigation destinations and verbs for actions.
+- Keep button labels short and describe their actual outcomes.
+- Do not repeat information between titles, descriptions, labels and helper text.
+- Explain errors using the problem, known cause and recovery action.
+- Clearly communicate the consequences of destructive actions and permission changes.
+- Be transparent about AI capabilities, limitations, data access and actions.
+- Use accessible, inclusive and device-neutral language.
+- Avoid marketing language, exaggerated AI claims, excessive enthusiasm, decorative labels and unnecessary instructional text.
+- Remove any UI copy that does not help users understand, decide or act.
+
 
 # Anti-slop rules
 
